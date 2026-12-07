@@ -1,4 +1,4 @@
-# Hi, I'm [Your Name] 👋
+# Hi, I'm [Goodness] 👋
 
 **Operations & AI Automation Specialist** — I build systems, automations and AI workflows
 that help creative and service businesses run smoother.
@@ -13,12 +13,10 @@ can learn from it and rebuild it themselves.
 Zapier · Make · n8n · Google Workspace · Airtable · Postman · Claude · ChatGPT
 
 ## 📂 Featured work
-- [ai-ops-portfolio](link) — workflow builds, SOPs, tutorials and case studies
+- [ai-ops-portfolio](https://github.com/enuriebube-dotcom/ai-ops-portfolio)) — workflow builds, SOPs, tutorials and case studies
 - Process mapping: a client onboarding workflow
 - Lead intake: instant logging and auto-replies
 
 ## 📬 Tips & tutorials
-- Substack: [link]
-- LinkedIn: [link]
-
-*All projects use fictional sample data. No real client information.*
+- Substack: [https://open.substack.com/pub/goodnessanuri]
+- LinkedIn: [[link](https://www.linkedin.com/in/goodness-a-868272199?utm_source=share_via&utm_content=profile&utm_medium=member_ios)]
